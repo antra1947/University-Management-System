@@ -4,13 +4,13 @@
 
 ### Complete Enterprise Resource Planning Solution for Educational Institutions
 
-[![Stars](https://img.shields.io/github/stars/maheshsingh20/College-ERP?style=for-the-badge&logo=github)](https://github.com/maheshsingh20/College-ERP)
+[![Stars](https://img.shields.io/github/stars/antra1947/College-ERP?style=for-the-badge&logo=github)](https://github.com/antra1947/College-ERP)
 [![Python](https://img.shields.io/badge/Python-3.10+-blue?style=for-the-badge&logo=python)](https://www.python.org/)
 [![Django](https://img.shields.io/badge/Django-4.2.28-green?style=for-the-badge&logo=django)](https://www.djangoproject.com/)
 [![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
 [![Database](https://img.shields.io/badge/Database-SQLite%20%7C%20PostgreSQL-orange?style=for-the-badge&logo=postgresql)](https://www.postgresql.org/)
 
-[Report Bug](https://github.com/maheshsingh20/College-ERP/issues) • [Request Feature](https://github.com/maheshsingh20/College-ERP/issues)
+[Report Bug](https://github.com/antra1947/College-ERP/issues) • [Request Feature](https://github.com/antra1947/College-ERP/issues)
 
 **A modern, secure, and fully dynamic ERP system built with Django 4.2 for managing educational institutions efficiently.**
 
@@ -567,7 +567,7 @@ Ensure you have the following installed on your system:
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/maheshsingh20/College-ERP.git
+git clone https://github.com/antra1947/College-ERP.git
 cd College-ERP
 
 # 2. Create virtual environment
@@ -604,7 +604,7 @@ python manage.py runserver
 #### 1️⃣ Clone the Repository
 
 ```bash
-git clone https://github.com/maheshsingh20/College-ERP.git
+git clone https://github.com/antra1947/College-ERP.git
 cd College-ERP
 ```
 
@@ -1016,7 +1016,7 @@ Contributions make the open-source community an amazing place to learn, inspire,
 
 #### 🐛 Report Bugs
 
-1. Check if the bug is already reported in [Issues](https://github.com/maheshsingh20/College-ERP/issues)
+1. Check if the bug is already reported in [Issues](https://github.com/antra1947/College-ERP/issues)
 2. If not, create a new issue with:
    - Clear, descriptive title
    - Detailed description of the bug
@@ -1028,7 +1028,7 @@ Contributions make the open-source community an amazing place to learn, inspire,
 
 #### 💡 Suggest Features
 
-1. Check [existing feature requests](https://github.com/maheshsingh20/College-ERP/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement)
+1. Check [existing feature requests](https://github.com/antra1947/College-ERP/issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement)
 2. Create a new issue with:
    - Clear feature description
    - Use case and benefits
@@ -1209,8 +1209,8 @@ Contributors will be:
 
 If you have questions about contributing:
 - Check existing documentation
-- Ask in [GitHub Discussions](https://github.com/maheshsingh20/College-ERP/discussions)
-- Email: [maheshsingh0905a@gmail.com](mailto:maheshsingh0905a@gmail.com)
+- Ask in [GitHub Discussions](https://github.com/antra1947/College-ERP/discussions)
+- Email: [antra1947@gmail.com](mailto:antra1947@gmail.com)
 
 ---
 
@@ -1223,7 +1223,7 @@ If you find this project helpful, please consider supporting it:
 ### ⭐ Star the Repository
 Show your appreciation by starring the repository on GitHub. It helps others discover the project!
 
-[![Star on GitHub](https://img.shields.io/github/stars/maheshsingh20/College-ERP?style=social)](https://github.com/maheshsingh20/College-ERP)
+[![Star on GitHub](https://img.shields.io/github/stars/antra1947/College-ERP?style=social)](https://github.com/antra1947/College-ERP)
 
 ### 🐛 Report Bugs
 Help improve the project by reporting bugs and issues you encounter.
@@ -1297,7 +1297,7 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 ```
 MIT License
 
-Copyright (c) 2024 Mahesh Singh
+Copyright (c) 2024 Antra Gupta
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
